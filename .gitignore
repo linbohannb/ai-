@@ -1,0 +1,15 @@
+node_modules/
+tmp/
+.codex/
+
+data/raw/
+data/events/
+
+reports/
+
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
+
+2026-06-10.pdf

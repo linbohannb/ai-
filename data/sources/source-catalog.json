@@ -1,0 +1,40 @@
+{
+  "generated_at": "2026-06-12T00:00:00+08:00",
+  "sources": [
+    {
+      "id": "openai-blog",
+      "company": "OpenAI",
+      "type": "rss",
+      "url": "https://openai.com/news/rss.xml",
+      "themes": ["AI agent", "AI coding", "AI for Science"]
+    },
+    {
+      "id": "google-blog",
+      "company": "Google",
+      "type": "rss",
+      "url": "https://blog.google/technology/ai/rss/",
+      "themes": ["AI agent", "AI for Science"]
+    },
+    {
+      "id": "nvidia-blog",
+      "company": "NVIDIA",
+      "type": "rss",
+      "url": "https://blogs.nvidia.com/feed/",
+      "themes": ["compute", "chips"]
+    },
+    {
+      "id": "microsoft-blogs",
+      "company": "Microsoft",
+      "type": "rss",
+      "url": "https://blogs.microsoft.com/feed/",
+      "themes": ["AI agent", "AI coding"]
+    },
+    {
+      "id": "meta-engineering",
+      "company": "Meta",
+      "type": "rss",
+      "url": "https://engineering.fb.com/feed/",
+      "themes": ["AI agent", "compute"]
+    }
+  ]
+}

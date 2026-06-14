@@ -1,0 +1,24 @@
+{
+  "name": "project_2",
+  "version": "1.0.0",
+  "description": "AI frontier collection and weekly reporting pipeline",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test",
+    "frontier:setup": "node scripts/setup-frontier-workspace.js",
+    "frontier:run": "node scripts/run-frontier-pipeline.js",
+    "frontier:collect": "node scripts/collect-frontier-sources.js",
+    "frontier:ingest": "node scripts/ingest-frontier-inbox.js",
+    "frontier:events": "node scripts/build-frontier-events.js",
+    "frontier:weekly": "node scripts/build-weekly-frontier-report.js",
+    "frontier:pdf": "node generate-weekly-ai-pdf.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "pdf-parse": "^2.4.5",
+    "pdfkit": "^0.19.0"
+  }
+}
